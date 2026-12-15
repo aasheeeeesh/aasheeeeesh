@@ -58,7 +58,9 @@ I'm a passionate and curious developer who loves solving problems with code, exp
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**Hybrid Search RAG**](https://github.com/aasheeeeesh/Hybrid-Search-RAG) | Retrieval over 556 GitLab Handbook files that fuses BM25 and dense search with Reciprocal Rank Fusion. Recall@5: **71.4%** hybrid, 57.1% BM25, 64.3% dense. | Python, rank-bm25, bge-small-en-v1.5, ChromaDB |
+| [**MaatuMitra Voice**](https://github.com/aasheeeeesh/maatumitra-voice) | Voice-first visit recorder for frontline health workers: Kannada offline speech, voice confirmation of doses, and doctor approval before anything is saved. [3 min demo](https://youtu.be/Oc9DIaw2gTk) | Python, FastAPI, speech recognition, Docker |
+| [**Hybrid Search RAG**](https://github.com/aasheeeeesh/Hybrid-Search-RAG) | Retrieval over the GitLab Handbook that fuses BM25 and dense search with Reciprocal Rank Fusion, then reranks with a cross-encoder. Recall@5: **76.2%** reranked, 71.4% hybrid, 57.1% BM25; MRR 0.599. | Python, rank-bm25, bge-small-en-v1.5, ChromaDB, cross-encoder, FastAPI |
+| [**Linkflow Lab**](https://github.com/aasheeeeesh/LinkFlow) | Link-analysis site on the Common Crawl web graph: look up about **118 million** domains and run PageRank, TrustRank and HITS live. | Python, graph algorithms |
 | [**DermAssist**](https://github.com/aasheeeeesh/DermAssist) | Interpretable melanoma classifier on frozen ResNet50 embeddings with Captum occlusion heatmaps. **88.6%** accuracy, **0.95** AUC-ROC. | Python, PyTorch, scikit-learn, Streamlit |
 | [**Campus Financial Operations System**](https://github.com/aasheeeeesh/campus-financial-operations-system) | Role-based budget system where SQL triggers block overspending, blacklisted vendors, and late expenses, even if the API is bypassed. | React, Node.js, Express, MariaDB, JWT |
 | [**University ERP**](https://github.com/aasheeeeesh/FullStack_ERP) | Java desktop ERP with three user roles and a two-database design that separates authentication from ERP data. | Java, Swing, JDBC, MariaDB |
@@ -71,7 +73,7 @@ I'm a passionate and curious developer who loves solving problems with code, exp
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=aasheeeeesh&show_icons=true&theme=radical" />
   <br/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=aasheeeeesh&theme=radical&hide_border=true" />
+  <img src="https://streak-stats.demolab.com/?user=aasheeeeesh&theme=radical&hide_border=true" />
   <br/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aasheeeeesh&layout=compact&theme=radical&hide_border=true" />
 </div>
@@ -86,7 +88,7 @@ I'm a passionate and curious developer who loves solving problems with code, exp
 
 ### 🔨 Currently Building
 
-- Extending the Hybrid Search RAG project: larger evaluation set, reranking, cited answers, and an API endpoint
+- Hybrid Search RAG: cited answers on top of the reranked retriever (reranking and the API endpoint are done)
 - Putting DermAssist online as a live demo
 
 ---
@@ -102,8 +104,4 @@ I'm a passionate and curious developer who loves solving problems with code, exp
 ### ⚡ Fun Fact
 
 > I don’t just write code – I *train* it to behave 😎
-
----
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=aasheeeeesh&theme=react-dark&hide_border=true)
 
