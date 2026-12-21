@@ -80,22 +80,6 @@ I'm a passionate and curious developer who loves solving problems with code, exp
 
 ---
 
-### 🧩 Competitive Programming
-
-**350 problems solved** · LeetCode 266 (73 easy, 168 medium, 25 hard) · Codeforces 84, rating 1187 (max 1189)
-
-In 2026 I solved **188 problems** on LeetCode (43 easy, 124 medium, 21 hard) across **101 active days**, mostly in C++.
-
-<div align="center">
-  <a href="https://leetcode.com/u/aasheeeshh">
-    <img src="assets/leetcode-rewind-2026.jpg" width="360" alt="My LeetCode Rewind 2026: 308 accepted, 418 submissions; 43 easy, 124 medium and 21 hard problems solved; 2 badges; mostly C++" />
-  </a>
-  <br/>
-  <sub>My LeetCode Rewind 2026 · <a href="https://leetcode.com/u/aasheeeshh">LeetCode</a> · <a href="https://codeforces.com/profile/aasheeshhh">Codeforces</a> · <a href="https://codolio.com/profile/aasheeesh">Codolio</a></sub>
-</div>
-
----
-
 ### 🌱 Currently Learning
 
 - Advanced Machine Learning and data science
